@@ -475,7 +475,6 @@ bur.thedynamicleap.com
 byte-buff.com
 cdn2.bkdomain.cn
 cdn2.smrtai.cc
-china-ota.com
 clapslpist.com
 clapslport.com
 collection.shixunsuda.com
@@ -720,7 +719,6 @@ IP addresses:
 34.237.159.252
 38.145.197.30
 38.145.197.135
-42.121.236.55
 47.252.2.77
 50.112.209.158
 52.39.4.148
@@ -745,7 +743,6 @@ IP addresses:
 
 URLs:
 http://10.28.11.53:8080/otaupdate/update
-http://42.121.236.55/ota/service/request
 http://alibench-agent-rest.aliyuncs.com/agent
 http://cdn2.smrtai.cc/foreign-business/bridge/20260402151318/netspeed_config.json
 http://img.amhib.com/imp.php
@@ -757,7 +754,6 @@ http://ott.szbboys.com:8000
 http://piaas.ndcpp.com/alert/tos_download?path=
 http://tech.yytsiy.com:9901/box/sdkheart
 http://webnest.columbus2024.com/api/v1/cpu_report
-http://www.china-ota.com/ota/service/request
 http://yokaplayer.yokatvonline.com:8010
 http://zhuangshi.pproxy.top/proxy
 https://1007.filemail.com/api/file/get?filekey=-qmPfthHVFMLqE1q7OIsvDVHwOxtzxgwB9CmpLSieyb1iF0-YDC06nyRI_RSBJ0Fnke119qw
@@ -909,3 +905,15 @@ com.yk.debugtools
 com.yokatv.otaupdate
 com.zeasn.dynamic.plugin
 x.cpe
+
+
+Legacy firmware update endpoints (added November 26, 2026)
+These addresses are referenced in the Videostrong firmware updater analyzed on pp. 52–53 of the whitepaper and 
+were identified through firmware analysis only. Plume has not observed any network traffic to or from these endpoints. 
+Devices attempting to contact them may be running affected firmware. According to its current registrant, the domain 
+has been held by an individual since 2019 to prevent its misuse.
+
+china-ota.com
+42.121.236.55
+http://www.china-ota.com/ota/service/request
+http://42.121.236.55/ota/service/request
